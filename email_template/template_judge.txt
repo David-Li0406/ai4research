@@ -1,0 +1,10 @@
+<html>
+    <body>
+        <p style="line-height:1.5;">Hi {},<br><br>
+            Congrats on your insightful work "{}"! We will include it in the <a href="{}">paper list</a> on GitHub. Any feedback is greatly appreciated!<br><br>
+            Also, feel free to let us know if you have any work related to this in the future. We would also like to recommend our <a href="{}">LLM-as-a-judge website</a>, which includes many interesting resources and papers such as a comprehensive survey for LLM-as-a-judge and preference leakage problem in LLM judges. Looking forward to potential feedback and communication!<br><br>
+            Best,<br>
+            Dawei
+        </p>
+    </body>
+</html>

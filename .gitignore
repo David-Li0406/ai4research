@@ -1,0 +1,5 @@
+# Ignore Google OAuth secrets
+credentials.json
+token.json
+update.py
+test.py

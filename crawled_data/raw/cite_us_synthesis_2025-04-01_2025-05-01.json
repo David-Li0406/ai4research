@@ -1,0 +1,87 @@
+[
+  {
+    "title": "Tracking Evolving Relationship Between Characters in Books in the Era of Large Language Models",
+    "link": "https://aclanthology.org/2025.wnu-1.12/",
+    "abstract": "This work aims to assess the zero-shot social reasoning capabilities of LLMs by proposing various strategies based on the granularity of information used to track the fine \u2026"
+  },
+  {
+    "title": "A Survey of Large Language Models for Text Classification: What, Why, When, Where, and How",
+    "link": "https://www.techrxiv.org/doi/full/10.36227/techrxiv.174559786.61330197",
+    "abstract": "In an age where unstructured text data is growing rapidly, effective methods for text classification (TC) have become critical. Large Language Models (LLMs), such as the \u2026"
+  },
+  {
+    "title": "Exploring cognitive and aesthetic causality for multimodal aspect-based sentiment analysis",
+    "link": "https://ieeexplore.ieee.org/abstract/document/10979865/",
+    "abstract": "Multimodal aspect-based sentiment classification (MASC) is an emerging task due to an increase in user-generated multimodal content on social platforms, aimed at \u2026"
+  },
+  {
+    "title": "Minority Reports: Balancing Cost and Quality in Ground Truth Data Annotation",
+    "link": "https://arxiv.org/abs/2504.09341",
+    "abstract": "High-quality data annotation is an essential but laborious and costly aspect of developing machine learning-based software. We explore the inherent tradeoff between \u2026"
+  },
+  {
+    "title": "Meaning in Hyperspace: Word Embeddings as Tools for Cultural Measurement",
+    "link": "https://www.annualreviews.org/content/journals/10.1146/annurev-soc-090324-024027",
+    "abstract": "Word embeddings are language models that represent words as positions in an abstract many-dimensional meaning space. Despite a growing range of applications \u2026"
+  },
+  {
+    "title": "A Vulnerability Code Intent Summary Dataset",
+    "link": "https://arxiv.org/abs/2504.08180",
+    "abstract": "In the era of Large Language Models (LLMs), the code summarization technique boosts a lot, along with the emergence of many new significant works. However \u2026"
+  },
+  {
+    "title": "Building a Scam Narrative Corpus with Ensemble Learning",
+    "link": "https://www.ieee-security.org/TC/SPW2025/ConPro/papers/chadalavada-conpro25.pdf",
+    "abstract": "Users increasingly query LLM-enabled web chatbots for help with scam defense. The Consumer Financial Protection Bureau's complaints database is a rich data \u2026"
+  },
+  {
+    "title": "Navigating challenges/opportunities in developing smart agricultural extension platforms: Multi-media data mining techniques",
+    "link": "https://www.sciencedirect.com/science/article/pii/S2589721725000418",
+    "abstract": "Agricultural Extension (AE) research faces significant challenges in producing relevant and practical knowledge due to rapid advancements in artificial intelligence (AI). AE \u2026"
+  },
+  {
+    "title": "A survey on learning from data with label noise via deep neural networks",
+    "link": "https://www.tandfonline.com/doi/abs/10.1080/21642583.2025.2488120",
+    "abstract": "Deep neural networks (DNNs) have recently achieved remarkable breakthroughs across various domains, yet their performance is heavily reliant on the quality \u2026"
+  },
+  {
+    "title": "Predicting Field Experiments with Large Language Models",
+    "link": "https://arxiv.org/abs/2504.01167",
+    "abstract": "Large language models (LLMs) have demonstrated unprecedented emergent capabilities, including content generation, translation, and the simulation of human behavior \u2026"
+  },
+  {
+    "title": "An Empirical Study on the Effectiveness of Large Language Models for Binary Code Understanding",
+    "link": "https://arxiv.org/abs/2504.21803",
+    "abstract": "Binary code analysis plays a pivotal role in the field of software security and is widely used in tasks such as software maintenance, malware detection, software \u2026"
+  },
+  {
+    "title": "Sentiment and Social Signals in the Climate Crisis: A Survey on Analyzing Social Media Responses to Extreme Weather Events",
+    "link": "https://arxiv.org/abs/2504.18837",
+    "abstract": "Extreme weather events driven by climate change, such as wildfires, floods, and heatwaves, prompt significant public reactions on social media platforms. Analyzing the \u2026"
+  },
+  {
+    "title": "Emerging Data Practices: Data Work in the Era of Large Language Models",
+    "link": "https://dl.acm.org/doi/abs/10.1145/3706598.3714069",
+    "abstract": "Data is one of the foundational aspects of making Artificial Intelligence (AI) work as intended. As large language models (LLMs) become the epicenter of AI, it is crucial \u2026"
+  },
+  {
+    "title": "LLM Agents as AI Scientists: A Survey",
+    "link": "https://openreview.net/forum?id=bfdUWy6rUA",
+    "abstract": "In recent years, the rapid development of Large Language Models (LLMs) has significantly reshaped the landscape of scientific research, providing powerful support \u2026"
+  },
+  {
+    "title": "Fairshare Data Pricing for Large Language Models",
+    "link": "https://openreview.net/forum?id=QnFNXM5tBp",
+    "abstract": "Training data is a pivotal resource for building large language models (LLMs), but unfair pricing in data markets poses a serious challenge for both data buyers (eg, LLM \u2026"
+  },
+  {
+    "title": "Human Experts vs. Large Language Models: Evaluating Annotation Scheme and Guidelines Development for Clinical Narratives",
+    "link": "https://www.di.ubi.pt/~jpaulo/Text2Story2025/paper13.pdf",
+    "abstract": "Abstract Electronic Health Records (EHRs) contain vast amounts of unstructured narrative text, posing challenges for organization, curation, and automated \u2026"
+  },
+  {
+    "title": "Window Token Concatenation for Efficient Visual Large Language Models",
+    "link": "https://arxiv.org/abs/2504.04024",
+    "abstract": "To effectively reduce the visual tokens in Visual Large Language Models (VLLMs), we propose a novel approach called Window Token Concatenation (WiCo) \u2026"
+  }
+]

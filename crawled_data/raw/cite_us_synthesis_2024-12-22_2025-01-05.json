@@ -1,0 +1,22 @@
+[
+  {
+    "title": "MedHallBench: A New Benchmark for Assessing Hallucination in Medical Large Language Models",
+    "link": "https://arxiv.org/abs/2412.18947",
+    "abstract": "Medical Large Language Models (MLLMs) have demonstrated potential in healthcare applications, yet their propensity for hallucinations--generating medically \u2026"
+  },
+  {
+    "title": "ViLBias: A Framework for Bias Detection using Linguistic and Visual Cues",
+    "link": "https://arxiv.org/abs/2412.17052",
+    "abstract": "The integration of Large Language Models (LLMs) and Vision-Language Models (VLMs) opens new avenues for addressing complex challenges in multimodal \u2026"
+  },
+  {
+    "title": "Who Gets Recommended? Investigating Gender, Race, and Country Disparities in Paper Recommendations from Large Language Models",
+    "link": "https://arxiv.org/abs/2501.00367",
+    "abstract": "This paper investigates the performance of several representative large models in the tasks of literature recommendation and explores potential biases in research \u2026"
+  },
+  {
+    "title": "Mind the Data Gap: Bridging LLMs to Enterprise Data Integration",
+    "link": "https://arxiv.org/abs/2412.20331",
+    "abstract": "Leading large language models (LLMs) are trained on public data. However, most of the world's data is dark data that is not publicly accessible, mainly in the form of \u2026"
+  }
+]

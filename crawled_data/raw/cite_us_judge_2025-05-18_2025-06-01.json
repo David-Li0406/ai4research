@@ -1,0 +1,67 @@
+[
+  {
+    "title": "TSTBench: A Comprehensive Benchmark for Text Style Transfer",
+    "link": "https://www.mdpi.com/1099-4300/27/6/575",
+    "abstract": "In recent years, researchers in computational linguistics have shown a growing interest in the style of text, with a specific focus on the text style transfer (TST) task \u2026"
+  },
+  {
+    "title": "A Large Language Model-Enabled Control Architecture for Dynamic Resource Capability Exploration in Multi-Agent Manufacturing Systems",
+    "link": "https://arxiv.org/abs/2505.22814",
+    "abstract": "Manufacturing environments are becoming more complex and unpredictable due to factors such as demand variations and shorter product lifespans. This complexity \u2026"
+  },
+  {
+    "title": "Towards Conversational Development Environments: Using Theory-of-Mind and Multi-Agent Architectures for Requirements Refinement",
+    "link": "https://arxiv.org/abs/2505.20973",
+    "abstract": "Foundation Models (FMs) have shown remarkable capabilities in various natural language tasks. However, their ability to accurately capture stakeholder \u2026"
+  },
+  {
+    "title": "The Mirage of Multimodality: Where Truth is Tested and Honesty Unravels",
+    "link": "https://arxiv.org/abs/2505.20214",
+    "abstract": "Reasoning models have recently attracted significant attention, especially for tasks that involve complex inference. Their strengths exemplify the System II paradigm (slow \u2026"
+  },
+  {
+    "title": "DOGe: Defensive Output Generation for LLM Protection Against Knowledge Distillation",
+    "link": "https://arxiv.org/abs/2505.19504",
+    "abstract": "Large Language Models (LLMs) represent substantial intellectual and economic investments, yet their effectiveness can inadvertently facilitate model imitation via \u2026"
+  },
+  {
+    "title": "Multi-Domain Explainability of Preferences",
+    "link": "https://arxiv.org/abs/2505.20088",
+    "abstract": "Preference mechanisms, such as human preference, LLM-as-a-Judge (LaaJ), and reward models, are central to aligning and evaluating large language models (LLMs) \u2026"
+  },
+  {
+    "title": "CODE-DITING: A Reasoning-Based Metric for Functional Alignment in Code Evaluation",
+    "link": "https://arxiv.org/abs/2505.19502",
+    "abstract": "Trustworthy evaluation methods for code snippets play a crucial role in neural code generation. Traditional methods, which either rely on reference solutions or require \u2026"
+  },
+  {
+    "title": "Understanding and Mitigating Overrefusal in LLMs from an Unveiling Perspective of Safety Decision Boundary",
+    "link": "https://arxiv.org/abs/2505.18325",
+    "abstract": "Large language models (LLMs) have demonstrated remarkable capabilities across a wide range of tasks, yet they often refuse to answer legitimate queries-a \u2026"
+  },
+  {
+    "title": "Misaligning Reasoning with Answers--A Framework for Assessing LLM CoT Robustness",
+    "link": "https://arxiv.org/abs/2505.17406",
+    "abstract": "LLMs' decision-making process is opaque, prompting the need for explanation techniques like Chain-of-Thought. To investigate the relationship between answer and \u2026"
+  },
+  {
+    "title": "Chart-to-Experience: Benchmarking Multimodal LLMs for Predicting Experiential Impact of Charts",
+    "link": "https://arxiv.org/abs/2505.17374",
+    "abstract": "The field of Multimodal Large Language Models (MLLMs) has made remarkable progress in visual understanding tasks, presenting a vast opportunity to predict \u2026"
+  },
+  {
+    "title": "Can Large Language Models Understand Internet Buzzwords Through User-Generated Content",
+    "link": "https://arxiv.org/abs/2505.15071",
+    "abstract": "The massive user-generated content (UGC) available in Chinese social media is giving rise to the possibility of studying internet buzzwords. In this paper, we study if large \u2026"
+  },
+  {
+    "title": "Data Optimization for LLMs: A Survey",
+    "link": "https://www.techrxiv.org/doi/full/10.36227/techrxiv.174776562.20873028",
+    "abstract": "Large language models (LLMs) have attracted great attention in both academic and industrial communities in recent years. Numerous survey studies have \u2026"
+  },
+  {
+    "title": "Teach2Eval: An Indirect Evaluation Method for LLM by Judging How It Teaches",
+    "link": "https://arxiv.org/abs/2505.12259",
+    "abstract": "Recent progress in large language models (LLMs) has outpaced the development of effective evaluation methods. Traditional benchmarks rely on task-specific \u2026"
+  }
+]

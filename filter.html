@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paper List Viewer</title>
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+        }
+        th {
+            background-color: #f2f2f2;
+            text-align: left;
+        }
+        .abstract {
+            display: none;
+            margin-top: 10px;
+            font-size: 0.9em;
+            color: #555;
+        }
+        .toggle {
+            cursor: pointer;
+            color: #007BFF;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <h1>Paper List Viewer</h1>
+    <input type="file" id="fileInput" accept=".json">
+    <table id="paperTable">
+        <thead>
+            <tr>
+                <th>Title</th>
+                <th>Abstract</th>
+                <th>Link</th>
+                <th>Author</th>
+                <th>Email</th>
+                <th>Selected</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+    <button id="downloadButton">Download Selected</button>
+
+    <script>
+        let loadedFileName = "selected_papers.json";
+
+        document.getElementById('fileInput').addEventListener('change', function(event) {
+            const file = event.target.files[0];
+            if (file) {
+                loadedFileName = file.name.replace(/\.json$/, '') + '_selected.json';
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    const papers = JSON.parse(e.target.result);
+                    populateTable(papers);
+                };
+                reader.readAsText(file);
+            }
+        });
+
+        function populateTable(papers) {
+            const tableBody = document.querySelector('#paperTable tbody');
+            tableBody.innerHTML = '';
+            papers.forEach((paper, index) => {
+                const row = document.createElement('tr');
+                row.innerHTML = `
+                    <td>
+                        <span class="toggle" onclick="toggleAbstract(${index})">${paper.title}</span>
+                        <div class="abstract" id="abstract-${index}">${paper.abstract}</div>
+                    </td>
+                    <td>${paper.abstract}</td>
+                    <td><a href="${paper.link}" target="_blank">Link</a></td>
+                    <td><input type="text" class="author"></td>
+                    <td><input type="text" class="email"></td>
+                    <td><input type="checkbox" class="select"></td>
+                `;
+                tableBody.appendChild(row);
+            });
+        }
+
+        function toggleAbstract(index) {
+            const abstractDiv = document.getElementById(`abstract-${index}`);
+            if (abstractDiv.style.display === 'none') {
+                abstractDiv.style.display = 'block';
+            } else {
+                abstractDiv.style.display = 'none';
+            }
+        }
+
+        document.getElementById('downloadButton').addEventListener('click', function() {
+            const rows = document.querySelectorAll('#paperTable tbody tr');
+            const selectedPapers = [];
+            rows.forEach(row => {
+                const title = row.cells[0].innerText.split('\n')[0];
+                const abstract = row.cells[1].innerText;
+                const link = row.cells[2].querySelector('a').href;
+                const author = row.querySelector('.author').value;
+                const email = row.querySelector('.email').value;
+                const selected = row.querySelector('.select').checked;
+
+                if (selected) {
+                    selectedPapers.push({ title, abstract, link, author, email });
+                }
+            });
+
+            const blob = new Blob([JSON.stringify(selectedPapers, null, 2)], { type: 'application/json' });
+            const a = document.createElement('a');
+            a.href = URL.createObjectURL(blob);
+            a.download = loadedFileName;
+            a.click();
+        });
+    </script>
+</body>
+</html>

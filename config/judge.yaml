@@ -1,0 +1,23 @@
+# information for arxiv crawl
+api_key: 
+config_name: judge
+base_url: https://arxiv.org/search/advanced?advanced=&terms-0-term={}&terms-0-field=all&classification-computer_science=y&classification-physics_archives=all&classification-include_cross_list=include&date-filter_by=date_range&date-date_type=submitted_date&abstracts=show&order=submitted_date
+keywords: [llm-as-a-judge, llm judge, llm evaluator]
+from_date: 2025-05-18
+to_date: 2025-06-01
+
+# information for scholar crawl
+# ids can be found in the paper's citation page in google scholar
+paper_ids: [8785910815583116009]
+relevant_ids: [12234657800004242208,6262087471931650262,12020510525102512470,11107829673008620486]
+
+
+# information for sending email
+email: 
+password: 
+paper: "From Generation to Judgment: Opportunities and Challenges of LLM-as-a-judge"
+paper_url: "https://arxiv.org/abs/2411.16594"
+title: Highly relevant paper list about LLM-as-a-judge
+github: https://github.com/llm-as-a-judge/Awesome-LLM-as-a-judge
+template_file: email_template/template_judge.txt
+website: https://llm-as-a-judge.github.io/

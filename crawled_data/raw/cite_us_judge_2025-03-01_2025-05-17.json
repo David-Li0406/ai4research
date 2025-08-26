@@ -1,0 +1,102 @@
+[
+  {
+    "title": "LCES: Zero-shot Automated Essay Scoring via Pairwise Comparisons Using Large Language Models",
+    "link": "https://arxiv.org/abs/2505.08498",
+    "abstract": "Recent advances in large language models (LLMs) have enabled zero-shot automated essay scoring (AES), providing a promising way to reduce the cost and effort of \u2026"
+  },
+  {
+    "title": "Generative AI for Autonomous Driving: Frontiers and Opportunities",
+    "link": "https://arxiv.org/abs/2505.08854",
+    "abstract": "Generative Artificial Intelligence (GenAI) constitutes a transformative technological wave that reconfigures industries through its unparalleled capabilities for \u2026"
+  },
+  {
+    "title": "From Rankings to Insights: Evaluation Should Shift Focus from Leaderboard to Feedback",
+    "link": "https://arxiv.org/abs/2505.06698",
+    "abstract": "Automatic evaluation benchmarks such as MT-Bench, Arena-Hard, and Auto-Arena are seeing growing adoption for the evaluation of Large Language Models (LLMs) \u2026"
+  },
+  {
+    "title": "Drug recommendation system based on symptoms and user sentiment analysis (DRecSys-SUSA)",
+    "link": "https://repositorio.ipl.pt/entities/publication/5a26ba8e-7068-4750-af6d-c61b00be5d40",
+    "abstract": "The rapid growth of user-generated content on multiple online platforms has opened opportunities for improving decision-making across various domains, including \u2026"
+  },
+  {
+    "title": "Building Trust in AI via Safe and Responsible Use of LLMs",
+    "link": "https://search.proquest.com/openview/f7450259477192413b65783205aede58/1?pq-origsite=gscholar&cbl=18750&diss=y",
+    "abstract": "Artificial Intelligence (AI), and more recently Generative AI technologies like large language models (LLMs), have become pervasive, influencing diverse areas of society \u2026"
+  },
+  {
+    "title": "SymPlanner: Deliberate Planning in Language Models with Symbolic Representation",
+    "link": "https://arxiv.org/abs/2505.01479",
+    "abstract": "Planning remains a core challenge for language models (LMs), particularly in domains that require coherent multi-step action sequences grounded in external constraints \u2026"
+  },
+  {
+    "title": "Which agent causes task failures and when? on automated failure attribution of llm multi-agent systems",
+    "link": "https://arxiv.org/abs/2505.00212",
+    "abstract": "Failure attribution in LLM multi-agent systems-identifying the agent and step responsible for task failures-provides crucial clues for systems debugging but remains \u2026"
+  },
+  {
+    "title": "Sentiment and Social Signals in the Climate Crisis: A Survey on Analyzing Social Media Responses to Extreme Weather Events",
+    "link": "https://arxiv.org/abs/2504.18837",
+    "abstract": "Extreme weather events driven by climate change, such as wildfires, floods, and heatwaves, prompt significant public reactions on social media platforms. Analyzing the \u2026"
+  },
+  {
+    "title": "Context over Categories: Implementing the Theory of Constructed Emotion with LLM-Guided User Analysis",
+    "link": "https://dl.acm.org/doi/abs/10.1145/3706599.3721205",
+    "abstract": "Emotion analysis is a critical research area with applications in content moderation and personalized systems. Many existing approaches rely on Ekman's universal \u2026"
+  },
+  {
+    "title": "Benchmarking LLM-based Relevance Judgment Methods",
+    "link": "https://arxiv.org/abs/2504.12558",
+    "abstract": "Large Language Models (LLMs) are increasingly deployed in both academic and industry settings to automate the evaluation of information seeking systems, particularly \u2026"
+  },
+  {
+    "title": "Explainable AI in Usable Privacy and Security: Challenges and Opportunities",
+    "link": "https://arxiv.org/abs/2504.12931",
+    "abstract": "Large Language Models (LLMs) are increasingly being used for automated evaluations and explaining them. However, concerns about explanation quality \u2026"
+  },
+  {
+    "title": "Persona-judge: Personalized Alignment of Large Language Models via Token-level Self-judgment",
+    "link": "https://arxiv.org/abs/2504.12663",
+    "abstract": "Aligning language models with human preferences presents significant challenges, particularly in achieving personalization without incurring excessive \u2026"
+  },
+  {
+    "title": "A Human-AI Comparative Analysis of Prompt Sensitivity in LLM-Based Relevance Judgment",
+    "link": "https://arxiv.org/abs/2504.12408",
+    "abstract": "Large Language Models (LLMs) are increasingly used to automate relevance judgments for information retrieval (IR) tasks, often demonstrating agreement with human \u2026"
+  },
+  {
+    "title": "Heimdall: test-time scaling on the generative verification",
+    "link": "https://arxiv.org/abs/2504.10337",
+    "abstract": "An AI system can create and maintain knowledge only to the extent that it can verify that knowledge itself. Recent work on long Chain-of-Thought reasoning has \u2026"
+  },
+  {
+    "title": "Deep Reasoning Translation via Reinforcement Learning",
+    "link": "https://arxiv.org/abs/2504.10187",
+    "abstract": "Recently, deep reasoning LLMs (eg, OpenAI o1/o3 and DeepSeek-R1) have shown promising performance in various complex tasks. Free translation is an important and \u2026"
+  },
+  {
+    "title": "QM-ToT: A Medical Tree of Thoughts Reasoning Framework for Quantized Model",
+    "link": "https://arxiv.org/abs/2504.12334",
+    "abstract": "Large language models (LLMs) face significant challenges in specialized biomedical tasks due to the inherent complexity of medical reasoning and the sensitive \u2026"
+  },
+  {
+    "title": "NorEval: A Norwegian Language Understanding and Generation Evaluation Benchmark",
+    "link": "https://arxiv.org/abs/2504.07749",
+    "abstract": "This paper introduces NorEval, a new and comprehensive evaluation suite for large-scale standardized benchmarking of Norwegian generative language models (LMs) \u2026"
+  },
+  {
+    "title": "Beyond Accuracy: The Role of Calibration in Self-Improving Large Language Models",
+    "link": "https://arxiv.org/abs/2504.02902",
+    "abstract": "Large Language Models (LLMs) have demonstrated remarkable self-improvement capabilities, whereby models iteratively revise their outputs through self \u2026"
+  },
+  {
+    "title": "Do We Truly Need So Many Samples? Multi-LLM Repeated Sampling Efficiently Scale Test-Time Compute",
+    "link": "https://arxiv.org/abs/2504.00762",
+    "abstract": "This paper presents a simple, effective, and cost-efficient strategy to improve LLM performance by scaling test-time compute. Our strategy builds upon the repeated \u2026"
+  },
+  {
+    "title": "Zero-shot Benchmarking: A Framework for Flexible and Scalable Automatic Evaluation of Language Models",
+    "link": "https://arxiv.org/abs/2504.01001",
+    "abstract": "As language models improve and become capable of performing more complex tasks across modalities, evaluating them automatically becomes increasingly \u2026"
+  }
+]

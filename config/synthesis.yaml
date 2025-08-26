@@ -1,0 +1,22 @@
+# information for arxiv crawl
+api_key: 
+config_name: synthesis
+base_url: https://arxiv.org/search/advanced?advanced=&terms-0-term={}&terms-0-field=all&classification-computer_science=y&classification-physics_archives=all&classification-include_cross_list=include&date-filter_by=date_range&date-date_type=submitted_date&abstracts=show&order=submitted_date
+keywords: [llm data annotation, llm data synthesis, large language models data annotation, large language models data synthesis, llm distillation, large language models distillation, llm synthetic data]
+from_date: 2025-05-01
+to_date: 2025-06-01
+
+# information for scholar crawl
+# ids can be found in the paper's citation page in google scholar
+paper_ids: [15951900166407975645,5458454985631880936]
+relevant_ids: [5434851864534501768,3345976903773661606,11334811181004786652,13865737215504705399,15984730543751512462]
+
+
+# information for sending email
+email: 
+password: 
+paper: "Large Language Models for Data Annotation and Synthesis: A Survey"
+paper_url: "https://aclanthology.org/2024.emnlp-main.54/"
+title: A highly relevant paper list about LLM-based data annotation/synthesis & distillation
+github: https://github.com/Zhen-Tan-dmml/LLM4Annotation
+template_file: email_template/template_synthesis.txt

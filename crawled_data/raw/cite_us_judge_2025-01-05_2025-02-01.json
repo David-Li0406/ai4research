@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Atla Selene Mini: A General Purpose Evaluation Model",
+    "link": "https://arxiv.org/abs/2501.17195",
+    "abstract": "We introduce Atla Selene Mini, a state-of-the-art small language model-as-a-judge (SLMJ). Selene Mini is a general-purpose evaluator that outperforms the best SLMJs \u2026"
+  },
+  {
+    "title": "Solving the unsolvable: Translating case law in Hong Kong",
+    "link": "https://arxiv.org/abs/2501.09444",
+    "abstract": "This paper addresses the challenges translating case law under Hong Kong's bilingual legal system. It highlights the initial success of translating all written statutes into \u2026"
+  },
+  {
+    "title": "TiEBe: A Benchmark for Assessing the Current Knowledge of Large Language Models",
+    "link": "https://arxiv.org/abs/2501.07482",
+    "abstract": "In a rapidly evolving knowledge landscape and the increasing adoption of large language models, a need has emerged to keep these models continuously updated \u2026"
+  },
+  {
+    "title": "TalBot: An LLM-based robot assisted language learning system for children with language vulnerabilities",
+    "link": "https://research.abo.fi/files/65441119/preprint.pdf",
+    "abstract": "Children with language vulnerabilities need extra support in their language development. In an attempt to provide this kind of support, we present an LLM-based robot \u2026"
+  },
+  {
+    "title": "Visual Large Language Models for Generalized and Specialized Applications",
+    "link": "https://arxiv.org/abs/2501.02765",
+    "abstract": "Visual-language models (VLM) have emerged as a powerful tool for learning a unified embedding space for vision and language. Inspired by large language models \u2026"
+  }
+]

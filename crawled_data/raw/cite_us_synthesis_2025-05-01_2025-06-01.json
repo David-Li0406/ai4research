@@ -1,0 +1,87 @@
+[
+  {
+    "title": "Calibrating Pre-trained Language Classifiers on LLM-generated Noisy Labels via Iterative Refinement",
+    "link": "https://arxiv.org/abs/2505.19675",
+    "abstract": "The traditional process of creating labeled datasets is labor-intensive and expensive. Recent breakthroughs in open-source large language models (LLMs) have \u2026"
+  },
+  {
+    "title": "BinMetric: A Comprehensive Binary Analysis Benchmark for Large Language Models",
+    "link": "https://arxiv.org/abs/2505.07360",
+    "abstract": "Binary analysis remains pivotal in software security, offering insights into compiled programs without source code access. As large language models (LLMs) continue \u2026"
+  },
+  {
+    "title": "Multi-dimensional intelligent reorganization and utilization of knowledge in 'Biographies of Chinese Thinkers'",
+    "link": "https://www.nature.com/articles/s40494-025-01669-z",
+    "abstract": "Biographical texts often fail to fully showcase their rich semantic knowledge due to traditional narrative modes and knowledge gaps between authors and readers. A \u2026"
+  },
+  {
+    "title": "Generative AI for Serendipity Recommendations",
+    "link": "https://search.proquest.com/openview/216e77914c2ba15929fd9e7e358b76eb/1?pq-origsite=gscholar&cbl=18750&diss=y",
+    "abstract": "Serendipity is a concept associated with accidental and unexpected discoveries that are valuable. In the recent decade, many researchers have advocated \u2026"
+  },
+  {
+    "title": "View-Aware Contrastive Learning for Incomplete Tabular Data with Low-Label Regimes",
+    "link": "https://www.mdpi.com/2076-3417/15/11/6001",
+    "abstract": "To address the challenges of label sparsity and feature incompleteness in structured data, a self-supervised representation learning method based on multi-view \u2026"
+  },
+  {
+    "title": "LLM-in-the-Loop: Replicating Human Insight with LLMs for Better Machine Learning Applications",
+    "link": "https://www.researchgate.net/profile/Mengze-Hong/publication/388842783_LLM-in-the-Loop_Replicating_Human_Insight_with_LLMs_for_Better_Machine_Learning_Applications/links/683473a86b5a287c30456afa/LLM-in-the-Loop-Replicating-Human-Insight-with-LLMs-for-Better-Machine-Learning-Applications.pdf",
+    "abstract": "Building on the success of human-in-the-loop, where human wisdom is integrated into the development of machine learning algorithms, this position paper takes \u2026"
+  },
+  {
+    "title": "A Survey of LLM DATA",
+    "link": "https://arxiv.org/abs/2505.18458",
+    "abstract": "The integration of large language model (LLM) and data management (DATA) is rapidly redefining both domains. In this survey, we comprehensively review the \u2026"
+  },
+  {
+    "title": "Understanding and Mitigating Overrefusal in LLMs from an Unveiling Perspective of Safety Decision Boundary",
+    "link": "https://arxiv.org/abs/2505.18325",
+    "abstract": "Large language models (LLMs) have demonstrated remarkable capabilities across a wide range of tasks, yet they often refuse to answer legitimate queries-a \u2026"
+  },
+  {
+    "title": "VL-PAW: A Vision\u2013Language Dataset for Pear, Apple and Weed",
+    "link": "https://www.mdpi.com/2079-9292/14/10/2087",
+    "abstract": "Vision\u2013language models (VLMs) have achieved remarkable success in natural image domains, yet their potential remains underexplored in agriculture due to the \u2026"
+  },
+  {
+    "title": "ConspEmoLLM-v2: A robust and stable model to detect sentiment-transformed conspiracy theories",
+    "link": "https://arxiv.org/abs/2505.14917",
+    "abstract": "Despite the many benefits of large language models (LLMs), they can also cause harm, eg, through automatic generation of misinformation, including conspiracy \u2026"
+  },
+  {
+    "title": "Multi-Armed Bandits with Probes and Knapsacks: Algorithms, Theory and Applications",
+    "link": "https://search.proquest.com/openview/ca56f59565eb95b19149e8c77d1036af/1?pq-origsite=gscholar&cbl=18750&diss=y",
+    "abstract": "The multi-armed bandit (MAB) framework is a fundamental paradigm in decision theory and machine learning, in which a decision-maker sequentially selects one of \u2026"
+  },
+  {
+    "title": "OpenLKA: An Open Dataset of Lane Keeping Assist from Recent Car Models under Real-world Driving Conditions",
+    "link": "https://arxiv.org/abs/2505.09092",
+    "abstract": "Lane Keeping Assist (LKA) is widely adopted in modern vehicles, yet its real-world performance remains underexplored due to proprietary systems and limited data \u2026"
+  },
+  {
+    "title": "Grounding Synthetic Data Evaluations of Language Models in Unsupervised Document Corpora",
+    "link": "https://arxiv.org/abs/2505.08905",
+    "abstract": "Language Models (LMs) continue to advance, improving response quality and coherence. Given Internet-scale training datasets, LMs have likely encountered much of \u2026"
+  },
+  {
+    "title": "ViMRHP: A Vietnamese Benchmark Dataset for Multimodal Review Helpfulness Prediction via Human-AI Collaborative Annotation",
+    "link": "https://arxiv.org/abs/2505.07416",
+    "abstract": "Multimodal Review Helpfulness Prediction (MRHP) is an essential task in recommender systems, particularly in E-commerce platforms. Determining the helpfulness of \u2026"
+  },
+  {
+    "title": "A Survey on Bridging VLMs and Synthetic Data",
+    "link": "https://openreview.net/pdf?id=ThjDCZOljE",
+    "abstract": "Vision-language models (VLMs) have significantly advanced multimodal AI by learning joint representations of visual and textual data. However, their progress is hindered \u2026"
+  },
+  {
+    "title": "LookAlike: Consistent Distractor Generation in Math MCQs",
+    "link": "https://arxiv.org/abs/2505.01903",
+    "abstract": "Large language models (LLMs) are increasingly used to generate distractors for multiple-choice questions (MCQs), especially in domains like math education. However \u2026"
+  },
+  {
+    "title": "Building Trust in AI via Safe and Responsible Use of LLMs",
+    "link": "https://search.proquest.com/openview/f7450259477192413b65783205aede58/1?pq-origsite=gscholar&cbl=18750&diss=y",
+    "abstract": "Artificial Intelligence (AI), and more recently Generative AI technologies like large language models (LLMs), have become pervasive, influencing diverse areas of society \u2026"
+  }
+]

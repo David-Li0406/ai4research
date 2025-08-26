@@ -1,0 +1,77 @@
+[
+  {
+    "title": "ImageChain: Advancing Sequential Image-to-Text Reasoning in Multimodal Large Language Models",
+    "link": "https://arxiv.org/abs/2502.19409",
+    "abstract": "Reasoning over sequences of images remains a challenge for multimodal large language models (MLLMs). While recent models incorporate multi-image data during \u2026"
+  },
+  {
+    "title": "Learning to Align Multi-Faceted Evaluation: A Unified and Robust Framework",
+    "link": "https://arxiv.org/abs/2502.18874",
+    "abstract": "Large Language Models (LLMs) are being used more and more extensively for automated evaluation in various scenarios. Previous studies have attempted to fine-tune \u2026"
+  },
+  {
+    "title": "Understand User Opinions of Large Language Models via LLM-Powered In-the-Moment User Experience Interviews",
+    "link": "https://arxiv.org/abs/2502.15226",
+    "abstract": "Which large language model (LLM) is better? Every evaluation tells a story, but what do users really think about current LLMs? This paper presents CLUE, an LLM-powered \u2026"
+  },
+  {
+    "title": "On the Trustworthiness of Generative Foundation Models: Guideline, Assessment, and Perspective",
+    "link": "https://arxiv.org/abs/2502.14296",
+    "abstract": "Generative Foundation Models (GenFMs) have emerged as transformative tools. However, their widespread adoption raises critical concerns regarding trustworthiness \u2026"
+  },
+  {
+    "title": "MCQA-Eval: Efficient Confidence Evaluation in NLG with Gold-Standard Correctness Labels",
+    "link": "https://arxiv.org/abs/2502.14268",
+    "abstract": "Large Language Models (LLMs) require robust confidence estimation, particularly in critical domains like healthcare and law where unreliable outputs can lead to \u2026"
+  },
+  {
+    "title": "From Sub-Ability Diagnosis to Human-Aligned Generation: Bridging the Gap for Text Length Control via MARKERGEN",
+    "link": "https://arxiv.org/abs/2502.13544",
+    "abstract": "Despite the rapid progress of large language models (LLMs), their length-controllable text generation (LCTG) ability remains below expectations, posing a major \u2026"
+  },
+  {
+    "title": "Crowd Comparative Reasoning: Unlocking Comprehensive Evaluations for LLM-as-a-Judge",
+    "link": "https://arxiv.org/abs/2502.12501",
+    "abstract": "LLM-as-a-Judge, which generates chain-of-thought (CoT) judgments, has become a widely adopted auto-evaluation method. However, its reliability is compromised \u2026"
+  },
+  {
+    "title": "MMRC: A Large-Scale Benchmark for Understanding Multimodal Large Language Model in Real-World Conversation",
+    "link": "https://arxiv.org/abs/2502.11903",
+    "abstract": "Recent multimodal large language models (MLLMs) have demonstrated significant potential in open-ended conversation, generating more accurate and \u2026"
+  },
+  {
+    "title": "One for All: A General Framework of LLMs-based Multi-Criteria Decision Making on Human Expert Level",
+    "link": "https://arxiv.org/abs/2502.15778",
+    "abstract": "Multi-Criteria Decision Making~(MCDM) is widely applied in various fields, using quantitative and qualitative analyses of multiple levels and attributes to support \u2026"
+  },
+  {
+    "title": "SCALE: Towards Collaborative Content Analysis in Social Science with Large Language Model Agents and Human Intervention",
+    "link": "https://arxiv.org/abs/2502.10937",
+    "abstract": "Content analysis breaks down complex and unstructured texts into theory-informed numerical categories. Particularly, in social science, this process usually relies on \u2026"
+  },
+  {
+    "title": "The Mirage of Model Editing: Revisiting Evaluation in the Wild",
+    "link": "https://arxiv.org/abs/2502.11177",
+    "abstract": "Despite near-perfect results in artificial evaluations, the effectiveness of model editing in real-world applications remains unexplored. To bridge this gap, we propose to \u2026"
+  },
+  {
+    "title": "PlanGenLLMs: A Modern Survey of LLM Planning Capabilities",
+    "link": "https://arxiv.org/abs/2502.11221",
+    "abstract": "LLMs have immense potential for generating plans, transforming an initial world state into a desired goal state. A large body of research has explored the use of LLMs \u2026"
+  },
+  {
+    "title": "RefineCoder: Iterative Improving of Large Language Models via Adaptive Critique Refinement for Code Generation",
+    "link": "https://arxiv.org/abs/2502.09183",
+    "abstract": "Code generation has attracted increasing attention with the rise of Large Language Models (LLMs). Many studies have developed powerful code LLMs by \u2026"
+  },
+  {
+    "title": "Position: LLMs Can be Good Tutors in Foreign Language Education",
+    "link": "https://arxiv.org/abs/2502.05467",
+    "abstract": "While recent efforts have begun integrating large language models (LLMs) into foreign language education (FLE), they often rely on traditional approaches to learning tasks \u2026"
+  },
+  {
+    "title": "Self-Supervised Prompt Optimization",
+    "link": "https://arxiv.org/abs/2502.06855",
+    "abstract": "Well-designed prompts are crucial for enhancing Large language models'(LLMs) reasoning capabilities while aligning their outputs with task requirements \u2026"
+  }
+]

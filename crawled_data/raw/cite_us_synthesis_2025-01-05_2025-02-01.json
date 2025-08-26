@@ -1,0 +1,57 @@
+[
+  {
+    "title": "Heuristic Reflective Chain-of-Thought: Enhancing Multi-Step Reasoning in Large Language Models With Reflection and Heuristic Guidance",
+    "link": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5111365",
+    "abstract": "LLMs show great potential in handling multi-step logical reasoning via CoT prompting to generate steps guiding solutions. However, CoT and variants, with \u2026"
+  },
+  {
+    "title": "Leveraging local and global relationships for corrupted label detection",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0167739X2500024X",
+    "abstract": "The performance of the Machine learning and Deep learning models heavily depends on the quality and quantity of the training data. However, real-world datasets often \u2026"
+  },
+  {
+    "title": "Large Vision-Language Models for Knowledge-Grounded Data Annotation of Memes",
+    "link": "https://arxiv.org/abs/2501.13851",
+    "abstract": "Memes have emerged as a powerful form of communication, integrating visual and textual elements to convey humor, satire, and cultural messages. Existing research has \u2026"
+  },
+  {
+    "title": "RED-CT: A Systems Design Methodology for Using LLM-labeled Data to Train and Deploy Edge Linguistic Classifiers",
+    "link": "https://aclanthology.org/2025.coling-industry.5/",
+    "abstract": "Large language models (LLMs) have enhanced our ability to rapidly analyze and classify unstructured natural language data. However, concerns regarding cost, network \u2026"
+  },
+  {
+    "title": "Towards Large Reasoning Models: A Survey of Reinforced Reasoning with Large Language Models",
+    "link": "https://arxiv.org/abs/2501.09686",
+    "abstract": "Language has long been conceived as an essential tool for human reasoning. The breakthrough of Large Language Models (LLMs) has sparked significant research \u2026"
+  },
+  {
+    "title": "LLM4SR: A Survey on Large Language Models for Scientific Research",
+    "link": "https://arxiv.org/abs/2501.04306",
+    "abstract": "In recent years, the rapid advancement of Large Language Models (LLMs) has transformed the landscape of scientific research, offering unprecedented support across \u2026"
+  },
+  {
+    "title": "Fake news detection: comparative evaluation of BERT-like models and large language models with generative AI-annotated data",
+    "link": "https://link.springer.com/article/10.1007/s10115-024-02321-1",
+    "abstract": "Fake news poses a significant threat to public opinion and social stability in modern society. This study presents a comparative evaluation of BERT-like encoder-only \u2026"
+  },
+  {
+    "title": "RAG-Reward: Optimizing RAG with Reward Modeling and RLHF",
+    "link": "https://arxiv.org/abs/2501.13264",
+    "abstract": "Retrieval-augmented generation (RAG) enhances Large Language Models (LLMs) with relevant and up-to-date knowledge, improving their ability to answer knowledge \u2026"
+  },
+  {
+    "title": "Guided Persona-based AI Surveys: Can we replicate personal mobility preferences at scale using LLMs?",
+    "link": "https://arxiv.org/abs/2501.13955",
+    "abstract": "This study explores the potential of Large Language Models (LLMs) to generate artificial surveys, with a focus on personal mobility preferences in Germany. By \u2026"
+  },
+  {
+    "title": "Visual Large Language Models for Generalized and Specialized Applications",
+    "link": "https://arxiv.org/abs/2501.02765",
+    "abstract": "Visual-language models (VLM) have emerged as a powerful tool for learning a unified embedding space for vision and language. Inspired by large language models \u2026"
+  },
+  {
+    "title": "OpenLKA: an open dataset of lane keeping assist from market autonomous vehicles",
+    "link": "https://arxiv.org/abs/2501.03287",
+    "abstract": "The Lane Keeping Assist (LKA) system has become a standard feature in recent car models. While marketed as providing auto-steering capabilities, the system's \u2026"
+  }
+]

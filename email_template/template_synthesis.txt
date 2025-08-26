@@ -1,0 +1,10 @@
+<html>
+    <body>
+        <p style="line-height:1.5;">Hi {},<br><br>
+            Congrats on your insightful work "{}"! We will include it in the <a href="{}">paper list</a> on GitHub. Please feel free to let us know if you have any work related to this in the future and any feedback is greatly appreciated!.<br><br>
+            Also, we would like to recommend our survey paper: <a href="{}">Large Language Models for Data Annotation and Synthesis: A Survey</a>, which summarizes a series of data types, techniques and scenarios for data synthesis and distillation. Looking forward to potential feedback and communication!<br><br>
+            Best,<br>
+            Dawei
+        </p>
+    </body>
+</html>

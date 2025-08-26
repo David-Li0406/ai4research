@@ -1,0 +1,82 @@
+[
+  {
+    "title": "Text-to-SQL Domain Adaptation via Human-LLM Collaborative Data Annotation",
+    "link": "https://arxiv.org/abs/2502.15980",
+    "abstract": "Text-to-SQL models, which parse natural language (NL) questions to executable SQL queries, are increasingly adopted in real-world applications. However \u2026"
+  },
+  {
+    "title": "A survey on learning with noisy labels in Natural Language Processing: How to train models with label noise",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0952197625001575",
+    "abstract": "When applying deep neural network language models to related systems (eg, question answering systems, chatbots, and intelligent assistants), many datasets contain \u2026"
+  },
+  {
+    "title": "From Personas to Talks: Revisiting the Impact of Personas on LLM-Synthesized Emotional Support Conversations",
+    "link": "https://arxiv.org/abs/2502.11451",
+    "abstract": "The rapid advancement of Large Language Models (LLMs) has revolutionized the generation of emotional support conversations (ESC), offering scalable solutions with \u2026"
+  },
+  {
+    "title": "Prompting in the Dark: Assessing Human Performance in Prompt Engineering for Data Labeling When Gold Labels Are Absent",
+    "link": "https://arxiv.org/abs/2502.11267",
+    "abstract": "Millions of users prompt large language models (LLMs) for various tasks, but how good are people at prompt engineering? Do users actually get closer to their desired \u2026"
+  },
+  {
+    "title": "Enhancing RAG with Active Learning on Conversation Records: Reject Incapables and Answer Capables",
+    "link": "https://arxiv.org/abs/2502.09073",
+    "abstract": "Retrieval-augmented generation (RAG) is a key technique for leveraging external knowledge and reducing hallucinations in large language models (LLMs) \u2026"
+  },
+  {
+    "title": "Leveraging Learner Errors in Digital Argumentation Learning: How ALure Helps Students Learn from their Mistakes and Write Better Arguments",
+    "link": "https://www.alexandria.unisg.ch/bitstreams/f13ea4ed-8ac9-4b3a-a623-e5d4fe9d07d3/download",
+    "abstract": "Please quote as: Neshaei, SP, Tolzin, A., Berkle, Y., Leuchter, M., Leimeister, JM, Janson, A. & Wambsganss, T. (2025) Page 1 Please quote as: Neshaei, SP, Tolzin, A., Berkle \u2026"
+  },
+  {
+    "title": "Talking to the brain: Using Large Language Models as Proxies to Model Brain Semantic Representation",
+    "link": "https://arxiv.org/abs/2502.18725",
+    "abstract": "Traditional psychological experiments utilizing naturalistic stimuli face challenges in manual annotation and ecological validity. To address this, we introduce a \u2026"
+  },
+  {
+    "title": "Expert-level policy style measurement via knowledge distillation with large language model collaboration",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0306457325000329",
+    "abstract": "Policy style is a crucial concept in policy science that reflects persistent patterns in the policy process across different governance settings. Despite its importance \u2026"
+  },
+  {
+    "title": "A Survey of Model Architectures in Information Retrieval",
+    "link": "https://arxiv.org/abs/2502.14822",
+    "abstract": "This survey examines the evolution of model architectures in information retrieval (IR), focusing on two key aspects: backbone models for feature extraction and end \u2026"
+  },
+  {
+    "title": "On the Trustworthiness of Generative Foundation Models: Guideline, Assessment, and Perspective",
+    "link": "https://arxiv.org/abs/2502.14296",
+    "abstract": "Generative Foundation Models (GenFMs) have emerged as transformative tools. However, their widespread adoption raises critical concerns regarding trustworthiness \u2026"
+  },
+  {
+    "title": "Benchmarking Zero-Shot Facial Emotion Annotation with Large Language Models: A Multi-Class and Multi-Frame Approach in DailyLife",
+    "link": "https://arxiv.org/abs/2502.12454",
+    "abstract": "This study investigates the feasibility and performance of using large language models (LLMs) to automatically annotate human emotions in everyday scenarios. We \u2026"
+  },
+  {
+    "title": "From Selection to Generation: A Survey of LLM-based Active Learning",
+    "link": "https://arxiv.org/abs/2502.11767",
+    "abstract": "Active Learning (AL) has been a powerful paradigm for improving model efficiency and performance by selecting the most informative data points for labeling and \u2026"
+  },
+  {
+    "title": "MT-RAIG: Novel Benchmark and Evaluation Framework for Retrieval-Augmented Insight Generation over Multiple Tables",
+    "link": "https://arxiv.org/abs/2502.11735",
+    "abstract": "Recent advancements in table-based reasoning have expanded beyond factoid-level QA to address insight-level tasks, where systems should synthesize implicit \u2026"
+  },
+  {
+    "title": "CSP: A Simulator For Multi-Agent Ranking Competitions",
+    "link": "https://arxiv.org/abs/2502.11197",
+    "abstract": "In ranking competitions, document authors compete for the highest rankings by modifying their content in response to past rankings. Previous studies focused on human \u2026"
+  },
+  {
+    "title": "Balancing the Budget: Understanding Trade-offs Between Supervised and Preference-Based Finetuning",
+    "link": "https://arxiv.org/abs/2502.11284",
+    "abstract": "Post-training of Large Language Models often involves a pipeline of Supervised Finetuning (SFT) followed by Preference Finetuning (PFT) using methods like \u2026"
+  },
+  {
+    "title": "Artificial Intelligence in Spectroscopy: Advancing Chemistry from Prediction to Generation and Beyond",
+    "link": "https://arxiv.org/abs/2502.09897",
+    "abstract": "The rapid advent of machine learning (ML) and artificial intelligence (AI) has catalyzed major transformations in chemistry, yet the application of these methods to \u2026"
+  }
+]
